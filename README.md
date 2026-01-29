@@ -13,3 +13,7 @@ A deep learning–based web application for detecting Pneumonia from chest X-ray
 ```bash
 pip install -r requirements.txt
 python -m streamlit run app.py
+
+## Model File
+The trained ResNet50 model (`.h5`) is not included due to GitHub size limits.
+Please train the model separately or load it from a secure storage location.
